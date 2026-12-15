@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0C0E0D,50:191B1A,100:0C0E0D&height=190&text=ALBA%20RODRÍGUEZ&fontSize=45&fontColor=D5D9D5&fontAlignY=42&desc=DESIGN%20%2F%20DEVELOPMENT%20%2F%20SOUND&descSize=15&descAlignY=68"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0C0E0D,50:191B1A,100:0C0E0D&height=190&text=ALBA&fontSize=45&fontColor=D5D9D5&fontAlignY=42&desc=DESIGN%20%2F%20DEVELOPMENT%20%2F%20SOUND&descSize=15&descAlignY=68"/>
 
 ![Status](https://img.shields.io/badge/STATUS-ACTIVE-69E49A?style=flat-square&labelColor=191B1A)
 ![Location](https://img.shields.io/badge/BASED_IN-SPAIN-9763CF?style=flat-square&labelColor=191B1A)
@@ -28,7 +28,7 @@ exploring how digital solutions can address real-world needs
 while opening new possibilities for artistic expression.
 
 ```text
-> IDENTITY    Alba Rodríguez Álvarez
+> IDENTITY    Alba 
 > FOCUS       Digital products & software
 > APPROACH    Design, technology & creativity
 > INTERESTS   Accessibility, privacy & sound
