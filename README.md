@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ALBA RODRÍGUEZ
+# ALBA
 
 **Sound Designer · Creative Developer · Digital Experimentation**
 
