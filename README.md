@@ -1,7 +1,15 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171923,100:7965B5&height=220&section=header&text=Alba%20Rodríguez&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creative%20Technology%20%26%20Digital%20Experiences&descAlignY=58"/>
+<a href="https://github.com/albaraov?tab=repositories">
+  <img src="https://img.shields.io/badge/PROJECTS-393047?style=for-the-badge&logo=github&logoColor=white" alt="Projects">
+</a>
+
+<a href="https://github.com/albaraov?tab=stars">
+  <img src="https://img.shields.io/badge/INTERESTS-393047?style=for-the-badge&logo=github&logoColor=white" alt="Interests">
+</a>
+
+</div>
 
 ### Where creativity meets technology
 
