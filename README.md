@@ -36,15 +36,6 @@ sound production and emerging technologies.
 | **Voiceover Production** | Audio & digital production |
 | **Lynch LoFi** | Musical experimentation |
 
-## Areas of interest
-
-![Creative Coding](https://img.shields.io/badge/Creative_Coding-242631?style=for-the-badge)
-![Digital Design](https://img.shields.io/badge/Digital_Design-7965B5?style=for-the-badge)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-242631?style=for-the-badge)
-![Sound Design](https://img.shields.io/badge/Sound_Design-7965B5?style=for-the-badge)
-
----
-
 <div align="center">
 
 *Creating, exploring and experimenting.*
