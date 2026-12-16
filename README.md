@@ -3,12 +3,12 @@
 
 <img width="100%" alt="ALBA — Development, Cybersecurity, Design and Sound" src="https://capsule-render.vercel.app/api?type=rect&color=0:0C0E0D,50:191B1A,100:0C0E0D&height=200&text=ALBA&fontSize=85&fontColor=D5D9D5&fontAlignY=40&desc=DEVELOPMENT%20%2F%20CYBERSECURITY%20%2F%20DESIGN%20%2F%20SOUND&descSize=15&descAlignY=75"/>
 
-<sub>INDEPENDENT CREATOR · BASED IN SPAIN</sub>
+<sub>INDEPENDENT CREATOR · ASPIRING SECURITY ANALYST · BASED IN SPAIN</sub>
 
 <br><br>
 
 [![Projects](https://img.shields.io/badge/01_PROJECTS-191B1A?style=for-the-badge&logo=github&logoColor=69E49A)](#digital-products)
-[![Cybersecurity](https://img.shields.io/badge/02_CYBERSECURITY-191B1A?style=for-the-badge&logo=tryhackme&logoColor=69E49A)](#cybersecurity--digital-forensics)
+[![Cybersecurity](https://img.shields.io/badge/02_CYBERSECURITY-191B1A?style=for-the-badge&logo=tryhackme&logoColor=69E49A)](#cybersecurity-and-digital-investigation)
 [![Sound](https://img.shields.io/badge/03_SOUND-191B1A?style=for-the-badge&logo=soundcloud&logoColor=9763CF)](#sound-and-music)
 [![Interests](https://img.shields.io/badge/04_INTERESTS-191B1A?style=for-the-badge&logo=codepen&logoColor=69E49A)](#areas-of-interest)
 
@@ -18,27 +18,31 @@
 
 <sub>01 // PROFILE</sub>
 
-## Building, exploring and securing digital experiences.
+## Building, exploring and investigating digital systems.
 
-I'm a multidisciplinary creator working across software,
-digital product development, design and sound, with a 
-growing focus on cybersecurity and digital investigations.
+I'm a multidisciplinary creator working across software
+development, digital products, cybersecurity, design and sound.
 
-My work combines technology, creativity, security and 
-functionality. I'm interested in building digital solutions
-that address real-world needs, improve accessibility,
-protect digital privacy and explore new technological possibilities.
+My work connects technology, creativity, research and
+analytical thinking. I'm interested in understanding how
+digital systems work, identifying patterns and developing
+tools that address real-world needs.
 
-I'm currently developing my skills in defensive cybersecurity,
-digital forensics, security analysis and incident response
-through hands-on learning and independent projects.
+I'm currently pursuing a career in cybersecurity, with
+a focus on defensive security, threat intelligence,
+digital investigations and incident response.
+
+My approach combines associative thinking, creative
+problem-solving, technical exploration and curiosity
+across different disciplines.
 
 ```text
 IDENTITY    // ALBA
-FOCUS       // Development & cybersecurity
-APPROACH    // Technology, creativity & investigation
-INTERESTS   // Digital forensics, privacy & accessibility
-EXPLORATION // Defensive security & sound
+FOCUS       // Security analysis & software development
+MINDSET     // Associative & investigative thinking
+APPROACH    // Research, creativity & technology
+INTERESTS   // CTI, OSINT, DFIR & Threat Hunting
+PATH        // Blue Team & Security Operations
 LOCATION    // Spain
 ```
 
@@ -141,55 +145,59 @@ audio workflows and digital production.
 
 <sub>03 // SECURITY & INVESTIGATION</sub>
 
-## Cybersecurity & Digital Forensics
+## Cybersecurity and digital investigation
 
-Exploring the intersection of defensive cybersecurity,
-digital investigations, privacy and software development.
+Exploring defensive cybersecurity, threat intelligence
+and digital investigations through hands-on learning,
+research and independent software projects.
 
-My current learning path focuses on understanding digital 
-systems, investigating security events, analysing digital
-evidence and developing tools for security-related tasks.
+My current professional goal is to become a Security
+Analyst, with a particular interest in understanding
+security incidents, connecting digital evidence,
+recognising patterns and identifying emerging threats.
 
 <div align="center">
 
-![Blue Team](https://img.shields.io/badge/BLUE_TEAM-191B1A?style=for-the-badge&logoColor=69E49A)
-![DFIR](https://img.shields.io/badge/DFIR-191B1A?style=for-the-badge)
+![Blue Team](https://img.shields.io/badge/BLUE_TEAM-191B1A?style=for-the-badge)
+![Security Analysis](https://img.shields.io/badge/SECURITY_ANALYSIS-191B1A?style=for-the-badge)
+![CTI](https://img.shields.io/badge/CTI-191B1A?style=for-the-badge)
 ![OSINT](https://img.shields.io/badge/OSINT-191B1A?style=for-the-badge)
-![Privacy](https://img.shields.io/badge/PRIVACY-191B1A?style=for-the-badge)
-![SOC](https://img.shields.io/badge/SOC-191B1A?style=for-the-badge)
+![DFIR](https://img.shields.io/badge/DFIR-191B1A?style=for-the-badge)
 
 </div>
 
-### Areas of exploration
+### Areas of specialisation
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<sub>01 / DEFENSIVE SECURITY</sub>
+<sub>01 / SECURITY OPERATIONS</sub>
 
-<h3>Blue Team & SOC</h3>
+<h3>Blue Team & Security Analysis</h3>
 
-- Security monitoring
-- Threat detection
-- Log analysis
-- SIEM fundamentals
-- Incident response
-- Threat intelligence
+Security monitoring, event correlation, alert
+investigation and the analysis of potentially
+malicious activity.
+
+<code>SOC</code>
+<code>SIEM</code>
+<code>Detection</code>
 
 </td>
 <td width="50%" valign="top">
 
-<sub>02 / DIGITAL INVESTIGATION</sub>
+<sub>02 / THREAT INTELLIGENCE</sub>
 
-<h3>Digital Forensics</h3>
+<h3>Cyber Threat Intelligence</h3>
 
-- Digital evidence analysis
-- File metadata analysis
-- Incident reconstruction
-- Digital footprint investigation
-- Evidence integrity
-- Investigation reporting
+Researching cyber threats, contextualising security
+information and identifying relationships between
+events, behaviours and indicators.
+
+<code>CTI</code>
+<code>Research</code>
+<code>MITRE ATT&CK</code>
 
 </td>
 </tr>
@@ -197,38 +205,77 @@ evidence and developing tools for security-related tasks.
 <tr>
 <td width="50%" valign="top">
 
-<sub>03 / INTELLIGENCE & PRIVACY</sub>
+<sub>03 / OPEN-SOURCE INTELLIGENCE</sub>
 
 <h3>OSINT & Digital Privacy</h3>
 
-- Open-source intelligence
-- Digital identity
-- Online exposure
-- Information verification
-- Data protection
-- Privacy awareness
+Open-source research, information verification,
+digital identity, online exposure and privacy.
+
+<code>OSINT</code>
+<code>Privacy</code>
+<code>Investigation</code>
 
 </td>
 <td width="50%" valign="top">
 
-<sub>04 / SECURITY DEVELOPMENT</sub>
+<sub>04 / DIGITAL EVIDENCE</sub>
+
+<h3>Digital Forensics & Incident Response</h3>
+
+Exploring digital evidence, file metadata,
+incident reconstruction, evidence integrity
+and forensic investigation methodologies.
+
+<code>DFIR</code>
+<code>Forensics</code>
+<code>Incident Response</code>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<sub>05 / PROACTIVE DETECTION</sub>
+
+<h3>Threat Hunting</h3>
+
+Hypothesis-driven investigation, behavioural
+analysis and the identification of anomalous
+activity within digital environments.
+
+<code>Threat Hunting</code>
+<code>Patterns</code>
+<code>Detection</code>
+
+</td>
+<td width="50%" valign="top">
+
+<sub>06 / SECURITY DEVELOPMENT</sub>
 
 <h3>Security Automation</h3>
 
-- Python scripting
-- Log processing
-- File analysis
-- Data extraction
-- Security-related tools
-- Technical documentation
+Developing tools and scripts to support
+security analysis, information processing,
+investigation and technical reporting.
+
+<code>Python</code>
+<code>Automation</code>
+<code>Data analysis</code>
 
 </td>
 </tr>
 </table>
 
-### Security projects
+---
 
-<sub>INDEPENDENT PROJECTS // DEVELOPMENT ROADMAP</sub>
+<sub>04 // SECURITY PROJECTS</sub>
+
+## Cybersecurity portfolio
+
+Independent projects planned as part of my
+cybersecurity learning and professional development.
 
 <table>
 <tr>
@@ -238,9 +285,9 @@ evidence and developing tools for security-related tasks.
 
 <h3>TRACE Forensics</h3>
 
-A planned digital evidence analysis tool focused on
-file identification, metadata extraction, integrity
-verification and structured reporting.
+A planned digital evidence analysis tool focused
+on file identification, metadata extraction,
+integrity verification and structured reporting.
 
 <code>Python</code>
 <code>Metadata</code>
@@ -258,9 +305,9 @@ verification and structured reporting.
 
 <h3>LogHunter</h3>
 
-A planned security log analysis tool designed to
-identify anomalous events, process authentication
-records and reconstruct event timelines.
+A planned security log analysis tool designed
+to process authentication records, identify
+anomalies and reconstruct event timelines.
 
 <code>Python</code>
 <code>SQL</code>
@@ -300,13 +347,54 @@ practising defensive security workflows.
 
 <h3>Investigation Casebook</h3>
 
-A planned collection of documented cybersecurity
-investigations, forensic exercises, evidence analysis
-and simulated incident response cases.
+A planned collection of documented security
+investigations, forensic exercises, evidence
+analysis and simulated incident response cases.
 
 <code>DFIR</code>
 <code>Investigation</code>
-<code>Documentation</code>
+<code>Reporting</code>
+
+<br><br>
+
+<sub>○ PLANNED</sub>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<sub>SEC-005 / THREAT INTELLIGENCE</sub>
+
+<h3>Threat Intelligence Research</h3>
+
+A planned collection of research reports
+exploring publicly documented cyber threats,
+security trends and adversary behaviours.
+
+<code>CTI</code>
+<code>Research</code>
+<code>Analysis</code>
+
+<br><br>
+
+<sub>○ PLANNED</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<sub>SEC-006 / OPEN-SOURCE INTELLIGENCE</sub>
+
+<h3>OSINT Research Lab</h3>
+
+A planned research space focused on ethical
+open-source investigations, information
+verification and digital privacy.
+
+<code>OSINT</code>
+<code>Verification</code>
+<code>Privacy</code>
 
 <br><br>
 
@@ -316,26 +404,51 @@ and simulated incident response cases.
 </tr>
 </table>
 
-### Learning path
+---
 
-<sub>CONTINUOUS LEARNING // CYBERSECURITY</sub>
+<sub>05 // CONTINUOUS LEARNING</sub>
+
+## Cybersecurity learning path
+
+Developing practical cybersecurity skills through
+structured learning, authorised laboratories,
+technical research and independent projects.
+
+<div align="center">
+
+<a href="https://tryhackme.com/p/Albaraov">
+<img alt="TryHackMe profile" src="https://img.shields.io/badge/TRYHACKME_PROFILE-191B1A?style=for-the-badge&logo=tryhackme&logoColor=69E49A"/>
+</a>
+
+<br><br>
+
+<sub>TRYHACKME // ALBARAOV</sub>
+
+</div>
+
+### Training roadmap
 
 | LEARNING PATH | FOCUS | STATUS |
 | :--- | :--- | :--- |
-| [Pre Security](https://tryhackme.com/path/outline/presecurity) | Computing, networking & systems | First step |
+| [Pre Security](https://tryhackme.com/path/outline/presecurity) | Computing, networking & systems | Starting |
 | [Cyber Security 101](https://tryhackme.com/path/outline/cybersecurity101) | Cybersecurity fundamentals | Planned |
-| [SOC Level 1](https://tryhackme.com/path/outline/soclevel1) | Defensive security & SOC operations | Planned |
-| [SOC Level 2](https://tryhackme.com/path/outline/soclevel2) | Advanced security analysis | Planned |
-| Digital Forensics & Incident Response | Digital investigation & evidence | Future specialisation |
+| [SOC Level 1](https://tryhackme.com/path/outline/soclevel1) | Security analysis & SOC operations | Planned |
+| [SOC Level 2](https://tryhackme.com/path/outline/soclevel2) | Advanced security investigations | Future goal |
+| Cyber Threat Intelligence | Threat research & contextual analysis | Specialisation |
+| OSINT | Open-source intelligence | Specialisation |
+| Threat Hunting | Proactive threat detection | Specialisation |
+| DFIR | Digital forensics & incident response | Specialisation |
 
-<br>
+### Learning platforms
 
 <div align="center">
 
 [![TryHackMe](https://img.shields.io/badge/TRYHACKME-191B1A?style=for-the-badge&logo=tryhackme&logoColor=69E49A)](https://tryhackme.com/)
+
 [![Cisco](https://img.shields.io/badge/CISCO_NETWORKING_ACADEMY-191B1A?style=for-the-badge&logo=cisco&logoColor=69E49A)](https://www.netacad.com/)
 [![CyberDefenders](https://img.shields.io/badge/CYBERDEFENDERS-191B1A?style=for-the-badge&logoColor=69E49A)](https://cyberdefenders.org/)
 [![Microsoft Learn](https://img.shields.io/badge/MICROSOFT_LEARN-191B1A?style=for-the-badge&logoColor=69E49A)](https://learn.microsoft.com/)
+[![HTB Academy](https://img.shields.io/badge/HTB_ACADEMY-191B1A?style=for-the-badge&logo=hackthebox&logoColor=69E49A)](https://academy.hackthebox.com/)
 
 </div>
 
@@ -343,12 +456,12 @@ and simulated incident response cases.
 
 ---
 
-<sub>04 // CREATIVE WORK</sub>
+<sub>06 // CREATIVE WORK</sub>
 
 ## Sound and music
 
-Alongside software, cybersecurity and digital product
-development, I work with sound through music production,
+Alongside software development and cybersecurity,
+I work with sound through music production,
 composition, field recording and sound design.
 
 <table>
@@ -397,7 +510,7 @@ and sound collection.
 
 ---
 
-<sub>05 // KNOWLEDGE & EXPLORATION</sub>
+<sub>07 // KNOWLEDGE & EXPLORATION</sub>
 
 ## Areas of interest
 
@@ -414,19 +527,21 @@ and sound collection.
 - Artificial intelligence
 - Educational technology
 - Creative coding
+- Automation
 
 </td>
 <td width="50%" valign="top">
 
 <h3>Cybersecurity & investigation</h3>
 
+- Security analysis
 - Defensive cybersecurity
+- Cyber threat intelligence
+- OSINT
 - Digital forensics
+- Threat hunting
 - Incident response
-- Security operations
-- Threat intelligence
-- Open-source intelligence
-- Digital identity and privacy
+- Digital privacy
 
 </td>
 </tr>
@@ -448,15 +563,16 @@ and sound collection.
 </td>
 <td width="50%" valign="top">
 
-<h3>Research & innovation</h3>
+<h3>Research & analytical thinking</h3>
 
-- Digital investigation
+- Pattern recognition
+- Associative thinking
+- Information analysis
+- Digital investigations
+- Hypothesis-driven research
+- Systems thinking
 - Emerging technologies
-- Human-computer interaction
 - Ethical technology
-- Digital accessibility
-- Automation
-- Experimental development
 
 </td>
 </tr>
@@ -464,11 +580,11 @@ and sound collection.
 
 ---
 
-<sub>06 // WORKFLOW</sub>
+<sub>08 // WORKFLOW</sub>
 
 ## Tools and technologies
 
-### Development & creative workflow
+### Development and creative workflow
 
 | DIGITAL DEVELOPMENT | SOUND & PRODUCTION |
 | :--- | :--- |
@@ -488,12 +604,14 @@ and sound collection.
 ![Windows](https://img.shields.io/badge/Windows-191B1A?style=for-the-badge&logoColor=69E49A)
 ![Git](https://img.shields.io/badge/Git-191B1A?style=for-the-badge&logo=git&logoColor=69E49A)
 ![SQL](https://img.shields.io/badge/SQL-191B1A?style=for-the-badge&logo=sqlite&logoColor=69E49A)
+![PowerShell](https://img.shields.io/badge/PowerShell-191B1A?style=for-the-badge&logoColor=69E49A)
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-191B1A?style=for-the-badge&logo=wireshark&logoColor=69E49A)
 ![Wazuh](https://img.shields.io/badge/Wazuh-191B1A?style=for-the-badge&logoColor=69E49A)
 ![Autopsy](https://img.shields.io/badge/Autopsy-191B1A?style=for-the-badge&logoColor=69E49A)
 ![Splunk](https://img.shields.io/badge/Splunk-191B1A?style=for-the-badge&logo=splunk&logoColor=69E49A)
 ![Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-191B1A?style=for-the-badge&logoColor=69E49A)
+![MITRE](https://img.shields.io/badge/MITRE_ATT%26CK-191B1A?style=for-the-badge&logoColor=69E49A)
 
 </div>
 
@@ -503,13 +621,14 @@ and sound collection.
 
 ### Different disciplines. Connected by curiosity.
 
-Building tools. Exploring systems. Investigating the digital world.
+Building tools. Connecting patterns. Investigating the digital world.
 
 <sub>DEVELOPMENT / CYBERSECURITY / DESIGN / SOUND</sub>
 
 <br><br>
 
 [![Repositories](https://img.shields.io/badge/ALL_REPOSITORIES-191B1A?style=for-the-badge&logo=github&logoColor=69E49A)](https://github.com/albaraov?tab=repositories)
+[![TryHackMe](https://img.shields.io/badge/TRYHACKME-191B1A?style=for-the-badge&logo=tryhackme&logoColor=69E49A)](https://tryhackme.com/p/Albaraov)
 
 <br>
 
