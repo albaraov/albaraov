@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" alt="ALBA — Development, Cybersecurity, Design and Sound" src="https://capsule-render.vercel.app/api?type=rect&color=0:0C0E0D,50:191B1A,100:0C0E0D&height=200&text=ALBA&fontSize=85&fontColor=D5D9D5&fontAlignY=40&desc=DEVELOPMENT%20%2F%20CYBERSECURITY%20%2F%20DESIGN%20%2F%20SOUND&descSize=15&descAlignY=75"/>
+<img width="100%" alt="ALBA — Development, Cybersecurity and Sound" src="https://capsule-render.vercel.app/api?type=rect&color=0:0C0E0D,50:191B1A,100:0C0E0D&height=200&text=ALBA&fontSize=85&fontColor=D5D9D5&fontAlignY=40&desc=DEVELOPMENT%20%2F%20CYBERSECURITY%20%2F%20SOUND&descSize=15&descAlignY=75"/>
 
 <sub>INDEPENDENT CREATOR · ASPIRING SECURITY ANALYST · BASED IN SPAIN</sub>
 
@@ -21,7 +21,7 @@
 ## Building, exploring and investigating digital systems.
 
 I'm a multidisciplinary creator working across software
-development, digital products, cybersecurity, design and sound.
+development, cybersecurity, digital products and sound.
 
 My work connects technology, creativity, research and
 analytical thinking. I'm interested in understanding how
@@ -31,6 +31,9 @@ tools that address real-world needs.
 I'm currently pursuing a career in cybersecurity, with
 a focus on defensive security, threat intelligence,
 digital investigations and incident response.
+
+Alongside technology, I explore sound design, experimental
+music, music production and field recording.
 
 My approach combines associative thinking, creative
 problem-solving, technical exploration and curiosity
@@ -43,6 +46,7 @@ MINDSET     // Associative & investigative thinking
 APPROACH    // Research, creativity & technology
 INTERESTS   // CTI, OSINT, DFIR & Threat Hunting
 PATH        // Blue Team & Security Operations
+SOUND       // Experimental music & sound design
 LOCATION    // Spain
 ```
 
@@ -163,10 +167,11 @@ recognising patterns and identifying emerging threats.
 ![CTI](https://img.shields.io/badge/CTI-191B1A?style=for-the-badge)
 ![OSINT](https://img.shields.io/badge/OSINT-191B1A?style=for-the-badge)
 ![DFIR](https://img.shields.io/badge/DFIR-191B1A?style=for-the-badge)
+![Threat Hunting](https://img.shields.io/badge/THREAT_HUNTING-191B1A?style=for-the-badge)
 
 </div>
 
-### Areas of specialisation
+### Areas of exploration
 
 <table>
 <tr>
@@ -197,7 +202,7 @@ events, behaviours and indicators.
 
 <code>CTI</code>
 <code>Research</code>
-<code>MITRE ATT&CK</code>
+<code>MITRE ATT&amp;CK</code>
 
 </td>
 </tr>
@@ -434,17 +439,16 @@ technical research and independent projects.
 | [Cyber Security 101](https://tryhackme.com/path/outline/cybersecurity101) | Cybersecurity fundamentals | Planned |
 | [SOC Level 1](https://tryhackme.com/path/outline/soclevel1) | Security analysis & SOC operations | Planned |
 | [SOC Level 2](https://tryhackme.com/path/outline/soclevel2) | Advanced security investigations | Future goal |
-| Cyber Threat Intelligence | Threat research & contextual analysis | Specialisation |
-| OSINT | Open-source intelligence | Specialisation |
-| Threat Hunting | Proactive threat detection | Specialisation |
-| DFIR | Digital forensics & incident response | Specialisation |
+| Cyber Threat Intelligence | Threat research & contextual analysis | Future specialisation |
+| OSINT | Open-source intelligence | Future specialisation |
+| Threat Hunting | Proactive threat detection | Future specialisation |
+| DFIR | Digital forensics & incident response | Future specialisation |
 
 ### Learning platforms
 
 <div align="center">
 
 [![TryHackMe](https://img.shields.io/badge/TRYHACKME-191B1A?style=for-the-badge&logo=tryhackme&logoColor=69E49A)](https://tryhackme.com/)
-
 [![Cisco](https://img.shields.io/badge/CISCO_NETWORKING_ACADEMY-191B1A?style=for-the-badge&logo=cisco&logoColor=69E49A)](https://www.netacad.com/)
 [![CyberDefenders](https://img.shields.io/badge/CYBERDEFENDERS-191B1A?style=for-the-badge&logoColor=69E49A)](https://cyberdefenders.org/)
 [![Microsoft Learn](https://img.shields.io/badge/MICROSOFT_LEARN-191B1A?style=for-the-badge&logoColor=69E49A)](https://learn.microsoft.com/)
@@ -456,13 +460,18 @@ technical research and independent projects.
 
 ---
 
-<sub>06 // CREATIVE WORK</sub>
+<sub>06 // SOUND & CREATIVE WORK</sub>
 
 ## Sound and music
 
 Alongside software development and cybersecurity,
-I work with sound through music production,
-composition, field recording and sound design.
+I work with sound through experimental music,
+composition, field recording, music production
+and sound design.
+
+My sound practice explores textures, atmospheres,
+acoustic environments and the relationship between
+technology and sonic experimentation.
 
 <table>
 <tr>
@@ -506,6 +515,39 @@ and sound collection.
 
 </td>
 </tr>
+
+<tr>
+<td width="33%" valign="top">
+
+<sub>04 / SONIC EXPLORATION</sub>
+
+<h3>Sound Design</h3>
+
+Sound manipulation, texture creation,
+audio processing and sonic experimentation.
+
+</td>
+<td width="33%" valign="top">
+
+<sub>05 / EXPERIMENTATION</sub>
+
+<h3>Experimental Music</h3>
+
+Exploring unconventional musical
+structures, sound and composition.
+
+</td>
+<td width="33%" valign="top">
+
+<sub>06 / PRODUCTION</sub>
+
+<h3>Music Technology</h3>
+
+Digital instruments, audio tools
+and technology applied to music.
+
+</td>
+</tr>
 </table>
 
 ---
@@ -520,28 +562,32 @@ and sound collection.
 
 <h3>Development & technology</h3>
 
-- Software development
-- Digital product development
-- UX/UI design
-- Accessibility and inclusion
-- Artificial intelligence
-- Educational technology
-- Creative coding
-- Automation
+<ul>
+<li>Software development</li>
+<li>Digital product development</li>
+<li>Security tool development</li>
+<li>Accessibility and inclusion</li>
+<li>Artificial intelligence</li>
+<li>Educational technology</li>
+<li>Creative coding</li>
+<li>Automation</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
 <h3>Cybersecurity & investigation</h3>
 
-- Security analysis
-- Defensive cybersecurity
-- Cyber threat intelligence
-- OSINT
-- Digital forensics
-- Threat hunting
-- Incident response
-- Digital privacy
+<ul>
+<li>Security analysis</li>
+<li>Defensive cybersecurity</li>
+<li>Cyber threat intelligence</li>
+<li>OSINT</li>
+<li>Digital forensics</li>
+<li>Threat hunting</li>
+<li>Incident response</li>
+<li>Digital privacy</li>
+</ul>
 
 </td>
 </tr>
@@ -549,30 +595,34 @@ and sound collection.
 <tr>
 <td width="50%" valign="top">
 
-<h3>Sound & creative practices</h3>
+<h3>Sound & music</h3>
 
-- Sound design
-- Music production
-- Drone music
-- Field recording
-- Audio technology
-- Digital art
-- Sound composition
-- Audiovisual production
+<ul>
+<li>Sound design</li>
+<li>Music production</li>
+<li>Experimental music</li>
+<li>Drone music</li>
+<li>Field recording</li>
+<li>Audio technology</li>
+<li>Sound composition</li>
+<li>Sonic experimentation</li>
+</ul>
 
 </td>
 <td width="50%" valign="top">
 
 <h3>Research & analytical thinking</h3>
 
-- Pattern recognition
-- Associative thinking
-- Information analysis
-- Digital investigations
-- Hypothesis-driven research
-- Systems thinking
-- Emerging technologies
-- Ethical technology
+<ul>
+<li>Pattern recognition</li>
+<li>Associative thinking</li>
+<li>Information analysis</li>
+<li>Digital investigations</li>
+<li>Hypothesis-driven research</li>
+<li>Systems thinking</li>
+<li>Emerging technologies</li>
+<li>Ethical technology</li>
+</ul>
 
 </td>
 </tr>
@@ -584,14 +634,15 @@ and sound collection.
 
 ## Tools and technologies
 
-### Development and creative workflow
+### Development and sound production
 
 | DIGITAL DEVELOPMENT | SOUND & PRODUCTION |
 | :--- | :--- |
 | GitHub | Ableton Live |
 | Software & tool development | Audio production |
-| Digital product design | Field recording |
+| Security tool development | Field recording |
 | Creative coding | Sound design |
+| Automation | Experimental composition |
 
 ### Cybersecurity learning stack
 
@@ -601,17 +652,29 @@ and sound collection.
 
 ![Python](https://img.shields.io/badge/Python-191B1A?style=for-the-badge&logo=python&logoColor=69E49A)
 ![Linux](https://img.shields.io/badge/Linux-191B1A?style=for-the-badge&logo=linux&logoColor=69E49A)
-![Windows](https://img.shields.io/badge/Windows-191B1A?style=for-the-badge&logoColor=69E49A)
+![Windows](https://img.shields.io/badge/Windows-191B1A?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-191B1A?style=for-the-badge&logo=git&logoColor=69E49A)
 ![SQL](https://img.shields.io/badge/SQL-191B1A?style=for-the-badge&logo=sqlite&logoColor=69E49A)
-![PowerShell](https://img.shields.io/badge/PowerShell-191B1A?style=for-the-badge&logoColor=69E49A)
+![PowerShell](https://img.shields.io/badge/PowerShell-191B1A?style=for-the-badge)
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-191B1A?style=for-the-badge&logo=wireshark&logoColor=69E49A)
-![Wazuh](https://img.shields.io/badge/Wazuh-191B1A?style=for-the-badge&logoColor=69E49A)
-![Autopsy](https://img.shields.io/badge/Autopsy-191B1A?style=for-the-badge&logoColor=69E49A)
+![Wazuh](https://img.shields.io/badge/Wazuh-191B1A?style=for-the-badge)
+![Autopsy](https://img.shields.io/badge/Autopsy-191B1A?style=for-the-badge)
 ![Splunk](https://img.shields.io/badge/Splunk-191B1A?style=for-the-badge&logo=splunk&logoColor=69E49A)
-![Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-191B1A?style=for-the-badge&logoColor=69E49A)
-![MITRE](https://img.shields.io/badge/MITRE_ATT%26CK-191B1A?style=for-the-badge&logoColor=69E49A)
+![Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-191B1A?style=for-the-badge)
+![MITRE](https://img.shields.io/badge/MITRE_ATT%26CK-191B1A?style=for-the-badge)
+
+</div>
+
+### Sound and music production
+
+<div align="center">
+
+![Ableton Live](https://img.shields.io/badge/Ableton_Live-191B1A?style=for-the-badge&logo=abletonlive&logoColor=9763CF)
+![Sound Design](https://img.shields.io/badge/SOUND_DESIGN-191B1A?style=for-the-badge)
+![Field Recording](https://img.shields.io/badge/FIELD_RECORDING-191B1A?style=for-the-badge)
+![Experimental Music](https://img.shields.io/badge/EXPERIMENTAL_MUSIC-191B1A?style=for-the-badge)
+![Audio Technology](https://img.shields.io/badge/AUDIO_TECHNOLOGY-191B1A?style=for-the-badge)
 
 </div>
 
@@ -621,9 +684,9 @@ and sound collection.
 
 ### Different disciplines. Connected by curiosity.
 
-Building tools. Connecting patterns. Investigating the digital world.
+Building tools. Connecting patterns. Investigating the digital world. Exploring sound.
 
-<sub>DEVELOPMENT / CYBERSECURITY / DESIGN / SOUND</sub>
+<sub>DEVELOPMENT / CYBERSECURITY / SOUND</sub>
 
 <br><br>
 
