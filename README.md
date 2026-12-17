@@ -7,7 +7,7 @@
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0C0E0D,30:284437,65:292034,100:0C0E0D&height=65&section=header"/>
 
-**Cybersecurity · Digital Investigation · Independent Development**
+**Cybersecurity · Digital Investigation · Secure Development**
 
 `Threat Hunting` &nbsp; / &nbsp; `OSINT` &nbsp; / &nbsp; `Cyber Threat Intelligence`
 
@@ -16,31 +16,33 @@
 <br>
 
 [![Security](https://img.shields.io/badge/01_SECURITY-191B1A?style=for-the-badge&logo=tryhackme&logoColor=69E49A)](#cybersecurity)
-[![Projects](https://img.shields.io/badge/02_PROJECTS-191B1A?style=for-the-badge&logo=github&logoColor=69E49A)](#digital-products)
-[![Signal](https://img.shields.io/badge/03_SIGNAL-191B1A?style=for-the-badge)](#radio-and-signal)
-[![Sound](https://img.shields.io/badge/04_SOUND-191B1A?style=for-the-badge&logo=soundcloud&logoColor=9763CF)](#sound-and-music)
+[![Intelligence](https://img.shields.io/badge/02_INTELLIGENCE-191B1A?style=for-the-badge)](#digital-intelligence)
+[![Projects](https://img.shields.io/badge/03_PROJECTS-191B1A?style=for-the-badge&logo=github&logoColor=69E49A)](#digital-projects)
+[![Tools](https://img.shields.io/badge/04_TOOLS-191B1A?style=for-the-badge)](#tools-and-technologies)
 
 </div>
 
 ---
 
-<sub>01 / ABOUT</sub>
+<sub>01 / IDENTITY & MINDSET</sub>
 
 ## Alba
 
-Multidisciplinary, self-taught creator based in Spain,
-working on independent software projects and developing
-practical cybersecurity skills.
+Self-taught technology enthusiast based in Spain,
+developing practical cybersecurity skills through
+technical laboratories and independent software projects.
 
-My interests centre on digital investigation, open-source
-intelligence, threat detection, privacy and the analysis
-of complex systems.
+My interests centre on Threat Hunting, OSINT,
+Cyber Threat Intelligence, digital investigation
+and preventive security.
 
-I approach problems through expansive associative thinking,
-pattern recognition and technical experimentation,
-connecting information across different disciplines.
+My approach combines expansive associative thinking,
+pattern recognition and technical experimentation.
+I enjoy connecting seemingly unrelated information,
+formulating hypotheses and exploring problems
+from multiple perspectives.
 
-Open to junior cybersecurity opportunities.
+**Open to junior cybersecurity opportunities.**
 
 <div align="center">
 
@@ -48,60 +50,33 @@ Open to junior cybersecurity opportunities.
 OBSERVE ── CONNECT ── INVESTIGATE ── VERIFY
 </pre>
 
+<sub>SYSTEMS / PATTERNS / EVIDENCE / INTELLIGENCE</sub>
+
 </div>
 
 ---
 
-<sub>02 / SECURITY & INTELLIGENCE</sub>
+<sub>02 / SECURITY & ADVERSARIAL THINKING</sub>
 
 ## Cybersecurity
 
-Hands-on cybersecurity learning through authorised
+Hands-on cybersecurity practice through authorised
 laboratories, technical challenges and simulated
 security investigations.
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-<sub>01 / HUNT</sub>
-
-<h3>Threat Hunting</h3>
-
-Behavioural patterns, anomalies and proactive
-threat investigation.
-
-</td>
-<td width="33%" valign="top">
-
-<sub>02 / INTEL</sub>
-
-<h3>OSINT & CTI</h3>
-
-Open-source research, threat intelligence,
-information correlation and source verification.
-
-</td>
-<td width="33%" valign="top">
-
-<sub>03 / TRACE</sub>
-
-<h3>Digital Investigation</h3>
-
-Digital evidence, network activity,
-incident analysis and digital footprints.
-
-</td>
-</tr>
-</table>
+Exploring both offensive and defensive security,
+with a particular interest in adversarial behaviour,
+vulnerability assessment and threat detection.
 
 ### Areas of interest
 
-`Blue Team` `Red Team` `Security Operations`
+`Blue Team` `Red Team` `Threat Hunting`
 
-`Digital Forensics` `Network Analysis` `Digital Privacy`
+`Security Operations` `Incident Response`
 
-`Security Automation` `Adversarial Thinking`
+`Digital Forensics` `Network Analysis`
+
+`Application Security` `Security Automation`
 
 ### Practical training
 
@@ -109,10 +84,14 @@ incident analysis and digital footprints.
 <tr>
 <td width="50%" valign="top">
 
+<sub>01 / GUIDED LABORATORIES</sub>
+
 <h3>TryHackMe</h3>
 
-Cybersecurity fundamentals, security analysis
-and guided technical laboratories.
+Cybersecurity fundamentals, security analysis,
+technical laboratories and investigation exercises.
+
+<br>
 
 <a href="https://tryhackme.com/p/Albaraov">
 <img alt="TryHackMe profile" src="https://img.shields.io/badge/VIEW_PROFILE-191B1A?style=for-the-badge&logo=tryhackme&logoColor=69E49A"/>
@@ -121,10 +100,14 @@ and guided technical laboratories.
 </td>
 <td width="50%" valign="top">
 
+<sub>02 / ADVERSARIAL EXPLORATION</sub>
+
 <h3>Hack The Box</h3>
 
 Technical challenges, system exploration
 and adversarial problem-solving.
+
+<br>
 
 <a href="https://profile.hackthebox.com/profile/019fe798-a421-71f9-bf1a-c6a3924dc35c">
 <img alt="Hack The Box profile" src="https://img.shields.io/badge/VIEW_PROFILE-191B1A?style=for-the-badge&logo=hackthebox&logoColor=69E49A"/>
@@ -134,166 +117,141 @@ and adversarial problem-solving.
 </tr>
 </table>
 
-<sub>AUTHORISED LABORATORIES / ETHICAL RESEARCH / EVIDENCE-BASED ANALYSIS</sub>
-
 ---
 
-<sub>03 / INDEPENDENT DEVELOPMENT</sub>
+<sub>03 / INFORMATION & INTELLIGENCE</sub>
 
-## Digital products
+## Digital intelligence
 
-Independent software projects exploring privacy,
-accessibility, music technology and audio production.
+My main research interests involve discovering hidden
+patterns, connecting information and understanding
+the context behind digital threats.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<sub>001 / PRIVACY</sub>
+<sub>001 / HUNT</sub>
 
-<h3>Digital Footprint</h3>
+<h3>Threat Hunting</h3>
 
-Digital identity, online exposure,
-privacy and digital footprint awareness.
+Proactive threat investigation, behavioural
+patterns and anomaly analysis.
 
-<code>Privacy</code>
-<code>Digital identity</code>
-
-<br><br>
-
-<sub>◉ IN DEVELOPMENT</sub>
+<code>Detection</code>
+<code>Correlation</code>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<sub>002 / ACCESSIBILITY</sub>
+<sub>002 / INTEL</sub>
 
-<h3>Accessibility Map</h3>
+<h3>OSINT & CTI</h3>
 
-Digital mapping focused on accessibility
-for people with disabilities.
+Open-source research, threat intelligence,
+digital footprints and source verification.
 
-<code>Accessibility</code>
-<code>Social impact</code>
-
-<br><br>
-
-<sub>◉ IN DEVELOPMENT</sub>
+<code>OSINT</code>
+<code>Intelligence</code>
 
 </td>
-</tr>
+<td width="33%" valign="top">
 
-<tr>
-<td width="50%" valign="top">
+<sub>003 / TRACE</sub>
 
-<sub>003 / MUSIC TECHNOLOGY</sub>
+<h3>Digital Investigation</h3>
 
-<h3>Hypha Chord Lab</h3>
+Digital evidence, incident analysis,
+metadata and event reconstruction.
 
-Digital tools for musical harmony,
-composition and creative exploration.
-
-<code>Music technology</code>
-<code>Software</code>
-
-<br><br>
-
-<a href="https://github.com/albaraov/hypha-chord-lab">
-<img alt="Repository" src="https://img.shields.io/badge/REPOSITORY-191B1A?style=flat-square&logo=github&logoColor=69E49A"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<sub>004 / AUDIO TECHNOLOGY</sub>
-
-<h3>Voiceover Production</h3>
-
-Software and tools for voice,
-audio workflows and digital production.
-
-<code>Audio technology</code>
-<code>Software</code>
-
-<br><br>
-
-<a href="https://github.com/albaraov/Voiceover-production-">
-<img alt="Repository" src="https://img.shields.io/badge/REPOSITORY-191B1A?style=flat-square&logo=github&logoColor=69E49A"/>
-</a>
+<code>DFIR</code>
+<code>Evidence</code>
 
 </td>
 </tr>
 </table>
-
----
-
-<sub>04 / FREQUENCY & INFORMATION</sub>
-
-## Radio and signal
-
-Exploring software-defined radio (SDR), radio communications,
-electromagnetic signals and the relationship between
-frequencies, patterns and information.
 
 <div align="center">
 
 <pre>
-         ╭─╮             ╭──╮
-─────────╯ ╰────╮   ╭────╯  ╰─────────
-                ╰───╯
-
-░░▒▒▓▓██▓▓▒▒░░▒▓████▓▒░░▒▒▓▓██▓▓▒▒░░
+        DATA       SIGNAL       CONTEXT
+          ╲           │           ╱
+           ╲          │          ╱
+            ─── CORRELATION ───
+                      │
+                 HYPOTHESIS
+                      │
+                  EVIDENCE
+                      │
+                INTELLIGENCE
 </pre>
 
-<code>SDR</code>
-<code>Radio communications</code>
-<code>Signal processing</code>
-<code>Spectral analysis</code>
+<sub>INFORMATION / CONNECTIONS / VERIFICATION</sub>
 
 </div>
 
+Research interests grounded in ethical practice,
+authorised environments, privacy and evidence-based analysis.
+
 ---
 
-<sub>05 / FREQUENCY & TEXTURE</sub>
+<sub>04 / INDEPENDENT DEVELOPMENT</sub>
 
-## Sound and music
+## Digital projects
 
-Exploring drone music, experimental composition,
-field recording, sound systems and audio manipulation.
+Independent software development exploring digital
+privacy, accessibility and preventive security.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<sub>01 / MUSIC</sub>
+<sub>001 / DIGITAL PRIVACY</sub>
 
-<h3>Lynch LoFi</h3>
+<h3>Digital Footprint</h3>
 
-Atmospheric music and production.
+A project exploring digital identity, online exposure,
+open-source intelligence and privacy awareness.
 
-<a href="https://github.com/albaraov/Lynch-LoFi">
-<img alt="Repository" src="https://img.shields.io/badge/REPOSITORY-191B1A?style=flat-square&logo=github&logoColor=9763CF"/>
-</a>
+Focused on understanding the traces left by digital
+activity and their implications for personal privacy
+and information security.
+
+<br>
+
+<code>OSINT</code>
+<code>Digital Privacy</code>
+<code>Digital Identity</code>
+
+<br><br>
+
+<img alt="In development" src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-191B1A?style=flat-square&labelColor=284437"/>
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<sub>02 / DRONE</sub>
+<sub>002 / SECURE DEVELOPMENT</sub>
 
-<h3>Experimental Music</h3>
+<h3>Accessibility Map</h3>
 
-Sustained tones, evolving textures
-and sonic experimentation.
+An independent web application focused on
+accessibility for people with disabilities.
 
-</td>
-<td width="33%" valign="top">
+I also use my application as a controlled
+environment to explore preventive web security,
+secure development practices and vulnerability
+assessment.
 
-<sub>03 / FIELD</sub>
+<br>
 
-<h3>Sound Design</h3>
+<code>Web Development</code>
+<code>AppSec</code>
+<code>Secure by Design</code>
+<code>Accessibility</code>
 
-Field recordings, acoustic environments
-and sound manipulation.
+<br><br>
+
+<img alt="In development" src="https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-191B1A?style=flat-square&labelColor=284437"/>
 
 </td>
 </tr>
@@ -301,29 +259,29 @@ and sound manipulation.
 
 ---
 
-<sub>06 / TECHNICAL ENVIRONMENT</sub>
+<sub>05 / TECHNICAL ENVIRONMENT</sub>
 
 ## Tools and technologies
 
-**Development**
-
-![GitHub](https://img.shields.io/badge/GitHub-191B1A?style=flat-square&logo=github&logoColor=69E49A)
-![HTML](https://img.shields.io/badge/HTML-191B1A?style=flat-square&logo=html5&logoColor=69E49A)
-![CSS](https://img.shields.io/badge/CSS-191B1A?style=flat-square&logo=css&logoColor=69E49A)
-
-**Cybersecurity — Learning & experimentation**
+### Cybersecurity — Learning & experimentation
 
 ![Linux](https://img.shields.io/badge/Linux-191B1A?style=flat-square&logo=linux&logoColor=69E49A)
 ![Python](https://img.shields.io/badge/Python-191B1A?style=flat-square&logo=python&logoColor=69E49A)
 ![Wireshark](https://img.shields.io/badge/Wireshark-191B1A?style=flat-square&logo=wireshark&logoColor=69E49A)
 ![Nmap](https://img.shields.io/badge/Nmap-191B1A?style=flat-square)
 ![Networking](https://img.shields.io/badge/Networking-191B1A?style=flat-square)
+![OSINT](https://img.shields.io/badge/OSINT-191B1A?style=flat-square)
 
-**Signal & sound**
+### Development
 
-![SDR](https://img.shields.io/badge/SDR-191B1A?style=flat-square)
-![Ableton Live](https://img.shields.io/badge/Ableton_Live-191B1A?style=flat-square&logo=abletonlive&logoColor=9763CF)
-![Audio Processing](https://img.shields.io/badge/Audio_Processing-191B1A?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-191B1A?style=flat-square&logo=github&logoColor=69E49A)
+![HTML5](https://img.shields.io/badge/HTML5-191B1A?style=flat-square&logo=html5&logoColor=69E49A)
+![CSS](https://img.shields.io/badge/CSS-191B1A?style=flat-square&logo=css&logoColor=69E49A)
+
+### Training platforms
+
+![TryHackMe](https://img.shields.io/badge/TryHackMe-191B1A?style=flat-square&logo=tryhackme&logoColor=69E49A)
+![Hack The Box](https://img.shields.io/badge/Hack_The_Box-191B1A?style=flat-square&logo=hackthebox&logoColor=69E49A)
 
 ---
 
